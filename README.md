@@ -4,19 +4,26 @@ Tested implementations of publicly available hiring coding challenges from major
 
 > **License note**: `anthropic/original_performance_takehome` is based on Anthropic's public take-home repo, whose header grants permission to modify and use while asking not to publish/redistribute solutions publicly. Keep this repository **private**.
 
+## Wiki & AI Lessons Learned
+
+Every challenge has a dedicated wiki page in [`wiki/`](wiki/Home.md) covering the solution architecture, **Engineering Lessons Learned**, and **Using AI & Agents on This Problem**:
+
+- **[Wiki Home](wiki/Home.md)**
+- **[AI and Agent Lessons](wiki/AI-and-Agent-Lessons.md)** — cross-cutting lessons from using AI & agents across all 9 challenges
+
 ## Challenges Included
 
-| Company | Challenge | Source | Path |
-| --- | --- | --- | --- |
-| **Anthropic** | Original Performance Engineering Take-Home (VLIW SIMD kernel) | Official public repo ([anthropics/original_performance_takehome](https://github.com/anthropics/original_performance_takehome)) | `anthropic/original_performance_takehome/` |
-| **Anthropic** | In-Memory DB (4-level CodeSignal OA: CRUD, prefix scan, TTL, backup/restore, nested transactions) | Publicly reported SWE OA | `anthropic/in_memory_db/` |
-| **Anthropic** | Same-Domain Web Crawler (sync BFS + thread-pool concurrent deduplication) | Publicly reported SWE live coding | `anthropic/web_crawler/` |
-| **Anthropic** | Stack Samples to Execution Trace Events (+ inclusive/self-time profiler) | Publicly reported SWE/ML coding | `anthropic/stack_trace_converter/` |
-| **Hugging Face** | Post-Training Internship Take-Home (Best-of-N with weighted PRM selection on MATH-500) | Official public repo ([huggingface/post-training-takehome](https://github.com/huggingface/post-training-takehome)) | `huggingface/post_training_takehome/` |
-| **OpenAI** | Versioned KV Store with binary-safe length-prefix serialization & atomic persistence | Publicly reported SWE coding | `openai/versioned_kv_store/` |
-| **OpenAI** | Resumable Iterator (`get_state`/`set_state` for lists, multi-file JSON, nested 2D) | Publicly reported SWE TDD coding | `openai/resumable_iterator/` |
-| **OpenAI** | Unix `cd` with symlink resolution & cycle detection | Publicly reported SWE coding | `openai/unix_cd_symlinks/` |
-| **Cognition (Devin)** | "Build Your Own Devin" — sandboxed autonomous coding agent loop with test verification gate | Publicly reported SWE challenge (Cognition has no public repo) | `cognition_devin/mini_devin/` |
+| Company | Challenge | Source | Code | Wiki |
+| --- | --- | --- | --- | --- |
+| **Anthropic** | Original Performance Engineering Take-Home (VLIW SIMD kernel) | Official public repo ([anthropics/original_performance_takehome](https://github.com/anthropics/original_performance_takehome)) | `anthropic/original_performance_takehome/` | [Wiki](wiki/Anthropic-Performance-Takehome.md) |
+| **Anthropic** | In-Memory DB (4-level CodeSignal OA: CRUD, prefix scan, TTL, backup/restore, nested transactions) | Publicly reported SWE OA | `anthropic/in_memory_db/` | [Wiki](wiki/Anthropic-In-Memory-DB.md) |
+| **Anthropic** | Same-Domain Web Crawler (sync BFS + thread-pool concurrent deduplication) | Publicly reported SWE live coding | `anthropic/web_crawler/` | [Wiki](wiki/Anthropic-Web-Crawler.md) |
+| **Anthropic** | Stack Samples to Execution Trace Events (+ inclusive/self-time profiler) | Publicly reported SWE/ML coding | `anthropic/stack_trace_converter/` | [Wiki](wiki/Anthropic-Stack-Trace-Converter.md) |
+| **Hugging Face** | Post-Training Internship Take-Home (Best-of-N with weighted PRM selection on MATH-500) | Official public repo ([huggingface/post-training-takehome](https://github.com/huggingface/post-training-takehome)) | `huggingface/post_training_takehome/` | [Wiki](wiki/HuggingFace-Post-Training-Takehome.md) |
+| **OpenAI** | Versioned KV Store with binary-safe length-prefix serialization & atomic persistence | Publicly reported SWE coding | `openai/versioned_kv_store/` | [Wiki](wiki/OpenAI-Versioned-KV-Store.md) |
+| **OpenAI** | Resumable Iterator (`get_state`/`set_state` for lists, multi-file JSON, nested 2D) | Publicly reported SWE TDD coding | `openai/resumable_iterator/` | [Wiki](wiki/OpenAI-Resumable-Iterator.md) |
+| **OpenAI** | Unix `cd` with symlink resolution & cycle detection | Publicly reported SWE coding | `openai/unix_cd_symlinks/` | [Wiki](wiki/OpenAI-Unix-CD-Symlinks.md) |
+| **Cognition (Devin)** | "Build Your Own Devin" — sandboxed autonomous coding agent loop with test verification gate | Publicly reported SWE challenge (Cognition has no public repo) | `cognition_devin/mini_devin/` | [Wiki](wiki/Cognition-Mini-Devin.md) |
 
 ## Highlight: Anthropic Performance Take-Home Result
 
